@@ -220,6 +220,19 @@
 
         /* GAMES SECTION */
 
+        
+.game-art:has(.game-image) {
+    height: auto;
+    aspect-ratio: 1868 / 800;
+}
+
+.game-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
         section {
             padding: 90px 0;
             scroll-margin-top: 130px;
@@ -630,28 +643,14 @@
 
                     <!-- FLUFFY CLOUD CLICKER -->
 
-                    <article class="game-card">
+<div class="game-art cloud-art">
+    <img
+        src="fluffy-cloud-clicker.png"
+        alt="Fluffy Cloud Clicker - Tap. Puff. Collect rainbows."
+        class="game-image"
+    >
+</div>
 
-                        <div class="game-art cloud-art"
-                             aria-hidden="true">
-
-                            <span class="small-cloud cloud-one">
-                                ☁️
-                            </span>
-
-                            <span class="small-cloud cloud-two">
-                                ☁️
-                            </span>
-
-                            <span class="small-cloud cloud-three">
-                                ☁️
-                            </span>
-
-                            <span class="main-cloud">
-                                ☁️
-                            </span>
-
-                        </div>
 
                         <div class="game-content">
 
