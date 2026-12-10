@@ -1,0 +1,656 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get help with games and apps from Dripvex Studios. Find answers, report bugs and contact our support team.">
+
+    <title>Support | Dripvex Studios</title>
+
+    <style>
+        :root {
+            --background: #0b1018;
+            --surface: #141e2b;
+            --teal: #20c9c3;
+            --blue: #3b82f6;
+            --white: #f5f7fa;
+            --muted: #9caabd;
+            --border: rgba(255,255,255,0.09);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont,
+                         "Segoe UI", Arial, sans-serif;
+            background: var(--background);
+            color: var(--white);
+            line-height: 1.8;
+        }
+
+        a {
+            color: var(--teal);
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(11,16,24,0.96);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .navigation {
+            max-width: 1200px;
+            margin: auto;
+            padding: 16px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .studio-logo {
+            width: 230px;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px;
+        }
+
+        nav {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: var(--muted);
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: var(--teal);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 24px 60px;
+            background: radial-gradient(
+                ellipse at top,
+                rgba(32,201,195,0.15),
+                transparent 70%
+            );
+        }
+
+        .eyebrow {
+            color: var(--teal);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 6vw, 60px);
+            line-height: 1.2;
+            margin: 16px 0;
+            background: linear-gradient(
+                120deg, #ffffff, #20c9c3, #3b82f6
+            );
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: 12px auto;
+            color: var(--muted);
+            font-size: 17px;
+        }
+
+        main {
+            max-width: 900px;
+            margin: auto;
+            padding: 0 24px 70px;
+        }
+
+        .panel {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 32px;
+            margin-bottom: 24px;
+        }
+
+        h2 {
+            font-size: 25px;
+            line-height: 1.4;
+            margin: 0 0 18px;
+        }
+
+        h3 {
+            font-size: 18px;
+            color: var(--teal);
+        }
+
+        p, li {
+            color: #c6d0de;
+            font-size: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .game-header {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            margin-bottom: 28px;
+        }
+
+        .game-icon {
+            width: 110px;
+            height: 110px;
+            flex-shrink: 0;
+            object-fit: contain;
+            border-radius: 24px;
+            display: block;
+            border: 1px solid var(--border);
+        }
+
+        .game-header h2 {
+            margin: 0 0 6px;
+        }
+
+        .game-header p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .section-label {
+            color: var(--teal);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+        }
+
+        details {
+            background: rgba(255,255,255,0.025);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            margin-bottom: 12px;
+            overflow: hidden;
+        }
+
+        summary {
+            padding: 18px 20px;
+            cursor: pointer;
+            font-weight: 600;
+            color: var(--white);
+        }
+
+        summary:hover {
+            color: var(--teal);
+            background: rgba(32,201,195,0.04);
+        }
+
+        details[open] summary {
+            color: var(--teal);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .answer {
+            padding: 4px 20px 16px;
+        }
+
+        .contact-panel {
+            text-align: center;
+            background: linear-gradient(
+                145deg,
+                rgba(32,201,195,0.09),
+                var(--surface),
+                rgba(59,130,246,0.07)
+            );
+        }
+
+        .button {
+            display: inline-block;
+            padding: 13px 28px;
+            background: linear-gradient(
+                135deg, var(--teal), var(--blue)
+            );
+            color: #0b1018;
+            border-radius: 10px;
+            font-weight: 700;
+            margin: 12px 0;
+            transition: transform 0.2s ease;
+        }
+
+        .button:hover {
+            transform: translateY(-2px);
+            text-decoration: none;
+        }
+
+        .email-address {
+            display: block;
+            font-size: 14px;
+            color: var(--muted);
+            margin-top: 8px;
+        }
+
+        .notice {
+            border-left: 3px solid var(--teal);
+            background: rgba(32,201,195,0.06);
+            padding: 16px 20px;
+            border-radius: 0 10px 10px 0;
+            margin-top: 22px;
+        }
+
+        .notice p {
+            margin: 0;
+            font-size: 14px;
+        }
+
+        .back-home {
+            text-align: center;
+            margin-top: 36px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 36px 24px;
+            border-top: 1px solid var(--border);
+        }
+
+        footer p {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        footer a {
+            margin: 0 10px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 700px) {
+            .navigation {
+                flex-direction: column;
+                gap: 12px;
+                padding: 12px 16px;
+            }
+
+            .studio-logo {
+                width: 190px;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 18px;
+            }
+
+            .hero {
+                padding: 45px 20px 35px;
+            }
+
+            main {
+                padding: 0 16px 45px;
+            }
+
+            .panel {
+                padding: 22px;
+            }
+
+            .game-header {
+                gap: 16px;
+            }
+
+            .game-icon {
+                width: 80px;
+                height: 80px;
+                border-radius: 18px;
+            }
+
+            h2 {
+                font-size: 21px;
+            }
+
+            summary {
+                padding: 14px 16px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="navigation">
+        <a href="index.html">
+            <img src="dripvex-logo.png"
+                 alt="Dripvex Studios"
+                 class="studio-logo">
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="index.html#games">Games</a>
+            <a href="support.html" class="active">Support</a>
+            <a href="privacy.html">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="eyebrow">Dripvex Studios</div>
+    <h1>How Can We Help?</h1>
+    <p>
+        We're here to help you get the most out of
+        your experience with our games and apps.
+        Find answers, report an issue or get in touch.
+    </p>
+</section>
+
+<main>
+
+    <!-- GAME SUPPORT -->
+
+    <section class="panel">
+
+        <div class="section-label">Game Support</div>
+
+        <div class="game-header">
+            <img src="fluffy-cloud-clicker.png"
+                 alt="Fluffy Cloud Clicker"
+                 class="game-icon">
+
+            <div>
+                <h2>Fluffy Cloud Clicker</h2>
+                <p>Tap. Puff. Collect rainbows.</p>
+            </div>
+        </div>
+
+        <h3>Frequently Asked Questions</h3>
+
+        <details>
+            <summary>How do I play Fluffy Cloud Clicker?</summary>
+            <div class="answer">
+                <p>
+                    Tap your fluffy cloud to collect
+                    raindrops. Use your earnings to
+                    unlock upgrades, helpers, boosts,
+                    skins and new sky themes as you
+                    progress through the game.
+                </p>
+            </div>
+        </details>
+
+        <details>
+            <summary>How is my game progress saved?</summary>
+            <div class="answer">
+                <p>
+                    Your game progress is stored locally
+                    on your device. You do not need to
+                    create an account or sign in.
+                </p>
+                <p>
+                    Deleting the game may permanently
+                    remove your saved progress.
+                </p>
+            </div>
+        </details>
+
+        <details>
+            <summary>Can I transfer my progress to another device?</summary>
+            <div class="answer">
+                <p>
+                    Fluffy Cloud Clicker stores progress
+                    locally on your device and does not
+                    offer an account-based cloud save
+                    system. Progress may not transfer
+                    when switching devices.
+                </p>
+            </div>
+        </details>
+
+        <details>
+            <summary>Do I have to watch advertisements?</summary>
+            <div class="answer">
+                <p>
+                    No. Rewarded video advertisements
+                    are entirely optional. You can enjoy
+                    the game without watching ads.
+                </p>
+                <p>
+                    Watching an available reward video
+                    can provide an additional in-game
+                    reward.
+                </p>
+            </div>
+        </details>
+
+        <details>
+            <summary>Why is a reward video unavailable?</summary>
+            <div class="answer">
+                <p>
+                    Reward videos depend on internet
+                    connectivity and advertisement
+                    availability from Google AdMob.
+                    Sometimes an advertisement may
+                    not be available.
+                </p>
+                <p>
+                    Check your internet connection
+                    and try again later.
+                </p>
+            </div>
+        </details>
+
+        <details>
+            <summary>I watched an ad but did not receive my reward.</summary>
+            <div class="answer">
+                <p>
+                    Make sure the video has finished
+                    and follow any on-screen instructions
+                    to close it.
+                </p>
+                <p>
+                    If your reward is still missing,
+                    contact us with a description of
+                    what happened, the reward you
+                    expected and your device information.
+                </p>
+            </div>
+        </details>
+
+        <details>
+            <summary>What should I do if the game freezes or crashes?</summary>
+            <div class="answer">
+                <p>Try the following steps:</p>
+                <ol>
+                    <li>Close and reopen the game.</li>
+                    <li>Check for available game updates.</li>
+                    <li>Restart your device.</li>
+                    <li>Make sure your device has sufficient storage.</li>
+                    <li>Contact us if the problem continues.</li>
+                </ol>
+                <p>
+                    Avoid deleting the game as a
+                    troubleshooting step, since this
+                    may remove your saved progress.
+                </p>
+            </div>
+        </details>
+
+        <details>
+            <summary>Does the game collect personal information?</summary>
+            <div class="answer">
+                <p>
+                    The game does not require an account
+                    or sign-in. Limited usage information
+                    and advertising-related data may
+                    be processed as described in our
+                    Privacy Policy.
+                </p>
+                <p>
+                    <a href="privacy.html">
+                        Read our Privacy Policy
+                    </a>
+                </p>
+            </div>
+        </details>
+
+        <details>
+            <summary>How can I suggest a new feature?</summary>
+            <div class="answer">
+                <p>
+                    We welcome your ideas! Whether you
+                    have suggestions for new clouds,
+                    themes, upgrades or gameplay
+                    features, you can send them to
+                    us by email.
+                </p>
+            </div>
+        </details>
+
+    </section>
+
+    <!-- BUG REPORTING -->
+
+    <section class="panel">
+
+        <div class="section-label">Technical Assistance</div>
+
+        <h2>Report a Bug</h2>
+
+        <p>
+            Found something that isn't working as
+            expected? Your feedback helps us improve
+            our games and create a better experience.
+        </p>
+
+        <p>
+            When reporting a technical issue, please
+            include as much of the following information
+            as possible:
+        </p>
+
+        <ul>
+            <li>The name of the game or app.</li>
+            <li>Your device model (for example, iPhone 16).</li>
+            <li>Your operating system version.</li>
+            <li>The game or app version, if known.</li>
+            <li>A description of the issue.</li>
+            <li>What you were doing when the issue occurred.</li>
+            <li>Any screenshots that may help explain the problem.</li>
+        </ul>
+
+        <div class="notice">
+            <p>
+                Please do not include passwords, payment
+                card details or other sensitive personal
+                information in your support request.
+            </p>
+        </div>
+
+        <a class="button"
+           href="mailto:dripvexstudios@gmail.com?subject=Bug%20Report%20-%20Fluffy%20Cloud%20Clicker">
+            Report a Bug
+        </a>
+
+    </section>
+
+    <!-- CONTACT SUPPORT -->
+
+    <section class="panel contact-panel">
+
+        <div class="section-label">Get in Touch</div>
+
+        <h2>Still Need Help?</h2>
+
+        <p>
+            Whether you have a question, need technical
+            assistance or simply want to share your
+            feedback, we'd love to hear from you.
+        </p>
+
+        <a class="button"
+           href="mailto:dripvexstudios@gmail.com?subject=Dripvex%20Studios%20Support">
+            Contact Support
+        </a>
+
+        <a class="email-address"
+           href="mailto:dripvexstudios@gmail.com">
+            dripvexstudios@gmail.com
+        </a>
+
+        <p>
+            We aim to respond to support requests
+            as soon as possible.
+        </p>
+
+    </section>
+
+    <!-- PRIVACY -->
+
+    <section class="panel">
+
+        <h2>Privacy &amp; Your Data</h2>
+
+        <p>
+            Your privacy matters to us. For information
+            about how we handle data, advertising,
+            analytics and your privacy rights, please
+            review our Privacy Policy.
+        </p>
+
+        <a href="privacy.html">View Privacy Policy</a>
+
+        <p>
+            For privacy-related questions or requests
+            concerning your personal information,
+            please contact us by email.
+        </p>
+
+    </section>
+
+    <div class="back-home">
+        <a href="index.html">Back to Homepage</a>
+    </div>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Dripvex Studios. All rights reserved.</p>
+
+    <div>
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support</a>
+    </div>
+</footer>
+
+</body>
+</html>
