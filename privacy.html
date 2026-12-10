@@ -1,0 +1,774 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for Fluffy Cloud Clicker by Dripvex Studios.">
+    <title>Privacy Policy | Dripvex Studios</title>
+
+    <style>
+        :root {
+            --background: #0b1018;
+            --surface: #141e2b;
+            --teal: #20c9c3;
+            --blue: #3b82f6;
+            --white: #f5f7fa;
+            --muted: #9caabd;
+            --border: rgba(255,255,255,0.09);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 120px;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont,
+                         "Segoe UI", Arial, sans-serif;
+            background: var(--background);
+            color: var(--white);
+            line-height: 1.8;
+        }
+
+        a {
+            color: var(--teal);
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(11,16,24,0.96);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .navigation {
+            max-width: 1200px;
+            margin: auto;
+            padding: 16px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .studio-logo {
+            width: 230px;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px;
+        }
+
+        nav {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: var(--muted);
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: var(--teal);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 75px 24px 55px;
+            background: radial-gradient(
+                ellipse at top,
+                rgba(32,201,195,0.13),
+                transparent 70%
+            );
+        }
+
+        .eyebrow {
+            color: var(--teal);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 6vw, 60px);
+            line-height: 1.2;
+            margin: 16px 0;
+            background: linear-gradient(
+                120deg, #ffffff, #20c9c3, #3b82f6
+            );
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero p {
+            color: var(--muted);
+            margin: 8px 0;
+        }
+
+        .updated {
+            font-size: 13px;
+            display: inline-block;
+            padding: 6px 16px;
+            border: 1px solid var(--border);
+            border-radius: 30px;
+            margin-top: 16px;
+            color: var(--muted);
+        }
+
+        main {
+            max-width: 900px;
+            margin: auto;
+            padding: 0 24px 70px;
+        }
+
+        .panel {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 32px;
+            margin-bottom: 24px;
+        }
+
+        .summary {
+            border-left: 3px solid var(--teal);
+            background: rgba(32,201,195,0.06);
+            padding: 22px;
+            border-radius: 0 12px 12px 0;
+            margin-top: 24px;
+        }
+
+        .summary strong {
+            color: var(--teal);
+        }
+
+        h2 {
+            font-size: 25px;
+            line-height: 1.4;
+            margin: 0 0 20px;
+            color: var(--white);
+        }
+
+        h3 {
+            font-size: 18px;
+            color: var(--teal);
+            margin: 28px 0 10px;
+        }
+
+        p, li {
+            color: #c6d0de;
+            font-size: 15px;
+        }
+
+        ul, ol {
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 9px;
+        }
+
+        .contents a {
+            color: #c6d0de;
+        }
+
+        .contents a:hover {
+            color: var(--teal);
+        }
+
+        .contact-email {
+            display: inline-block;
+            background: rgba(32,201,195,0.08);
+            border: 1px solid rgba(32,201,195,0.25);
+            padding: 12px 20px;
+            border-radius: 10px;
+            font-weight: 600;
+        }
+
+        .back-home {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .home-button {
+            display: inline-block;
+            padding: 12px 28px;
+            background: linear-gradient(
+                135deg, var(--teal), var(--blue)
+            );
+            color: #0b1018;
+            border-radius: 10px;
+            font-weight: 700;
+        }
+
+        footer {
+            text-align: center;
+            padding: 36px 24px;
+            border-top: 1px solid var(--border);
+        }
+
+        footer p {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        footer a {
+            margin: 0 10px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 700px) {
+            .navigation {
+                flex-direction: column;
+                gap: 12px;
+                padding: 12px 16px;
+            }
+
+            .studio-logo {
+                width: 190px;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 18px;
+            }
+
+            .hero {
+                padding: 45px 20px 35px;
+            }
+
+            main {
+                padding: 0 16px 45px;
+            }
+
+            .panel {
+                padding: 22px;
+            }
+
+            h2 {
+                font-size: 21px;
+            }
+
+            html {
+                scroll-padding-top: 160px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="navigation">
+        <a href="index.html">
+            <img src="dripvex-logo.png"
+                 alt="Dripvex Studios"
+                 class="studio-logo">
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="index.html#games">Games</a>
+            <a href="support.html">Support</a>
+            <a href="privacy.html" class="active">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="eyebrow">Dripvex Studios</div>
+    <h1>Privacy Policy</h1>
+    <p>Fluffy Cloud Clicker</p>
+    <div class="updated">
+        Last updated: 11 November 2026
+    </div>
+</section>
+
+<main>
+
+    <section class="panel">
+        <h2>Introduction</h2>
+
+        <p>
+            Fluffy Cloud Clicker ("the game") is made by
+            Dripvex Studios ("we", "us"). This policy explains
+            what information the game collects, why, who it
+            is shared with, and the choices you have. It
+            applies to the game on iPhone, iPad and Android.
+        </p>
+
+        <div class="summary">
+            <strong>The short version</strong>
+
+            <p>
+                There are no accounts and no sign-in, and
+                we never ask for your name, email, photos,
+                contacts or location. Your game progress
+                stays on your device.
+            </p>
+
+            <p>
+                The game sends a small amount of anonymous
+                usage information so we can improve it,
+                and the optional reward videos are provided
+                by Google AdMob, which collects device
+                information to deliver ads.
+            </p>
+        </div>
+    </section>
+
+    <section class="panel contents">
+        <h2>Table of Contents</h2>
+
+        <ol>
+            <li><a href="#information">Information we collect</a></li>
+            <li><a href="#usage">How we use information</a></li>
+            <li><a href="#sharing">Who we share information with</a></li>
+            <li><a href="#retention">How long we keep information</a></li>
+            <li><a href="#children">Children and teens</a></li>
+            <li><a href="#rights">Your choices and rights</a></li>
+            <li><a href="#security">Security</a></li>
+            <li><a href="#changes">Changes to this policy</a></li>
+            <li><a href="#contact">Contact us</a></li>
+        </ol>
+    </section>
+
+    <section class="panel" id="information">
+        <h2>1. Information we collect</h2>
+
+        <h3>Information you give us</h3>
+
+        <p>
+            None. The game has no accounts, sign-up, chat
+            or forms. If you email us, we receive your
+            email address and whatever you write, and use
+            it only to reply.
+        </p>
+
+        <h3>Game progress (stays on your device)</h3>
+
+        <p>
+            Your raindrops, boosts, helpers, skins, sky
+            themes, adventures, settings (such as sound
+            on or off) and a random game ID are saved
+            only on your device. We cannot see them.
+            Deleting the game deletes them.
+        </p>
+
+        <h3>Anonymous usage information (analytics)</h3>
+
+        <p>
+            To learn how the game is played and fix problems,
+            the game sends usage events to our analytics
+            service, provided by
+            <a href="https://newly.app">Newly</a>,
+            which processes them on our behalf.
+        </p>
+
+        <p>This includes:</p>
+
+        <ul>
+            <li>
+                A random ID created when the game is first
+                opened (not linked to your name, email or
+                any account).
+            </li>
+            <li>Which screens are opened.</li>
+            <li>
+                How often the game is opened and for
+                how long.
+            </li>
+            <li>
+                The device's platform and operating
+                system version (for example "iOS 19").
+            </li>
+            <li>The game's version.</li>
+            <li>
+                If you installed on Android, the install
+                referrer (which store link the install
+                came from), when available.
+            </li>
+        </ul>
+
+        <p>
+            We do not use this information to identify
+            you, and we do not sell it or use it for
+            advertising.
+        </p>
+
+        <h3>Advertising (optional reward videos)</h3>
+
+        <p>
+            The game offers optional videos you can choose
+            to watch for a reward (for example, doubling
+            the raindrops earned while away). These are
+            provided by Google AdMob.
+        </p>
+
+        <p>
+            Ads never start on their own and you never
+            have to watch one to play. We set AdMob to
+            show non-personalized ads only, rated for
+            teens (T) or lower.
+        </p>
+
+        <p>
+            Non-personalized ads are chosen from general
+            context (such as the game itself and your
+            rough location from your IP address), not
+            from a profile of your interests.
+        </p>
+
+        <p>
+            To show ads, measure them and prevent fraud,
+            Google may collect:
+        </p>
+
+        <ul>
+            <li>
+                Your device's IP address (used to estimate
+                country or city-level location).
+            </li>
+            <li>
+                Device information such as model,
+                operating system, language and screen size.
+            </li>
+            <li>
+                On Android, the Android advertising ID.
+            </li>
+            <li>
+                On iPhone, the game does not ask for
+                permission to track you, so Apple's
+                advertising identifier (IDFA) is not shared.
+            </li>
+            <li>
+                Ad interactions, such as whether a video
+                was shown, watched to the end or tapped.
+            </li>
+            <li>
+                Crash and performance information about
+                the ad software.
+            </li>
+        </ul>
+
+        <p>
+            Google's use of this information is described
+            in the following policies:
+        </p>
+
+        <ul>
+            <li>
+                <a href="https://policies.google.com/technologies/partner-sites">
+                    How Google uses information from
+                    sites or apps that use its services
+                </a>
+            </li>
+            <li>
+                <a href="https://policies.google.com/privacy">
+                    Google Privacy Policy
+                </a>
+            </li>
+        </ul>
+
+        <h3>Rating prompt</h3>
+
+        <p>
+            The game may show the App Store's or Google
+            Play's own rating card. Any rating or review
+            goes straight to Apple or Google; we do not
+            receive it from the game.
+        </p>
+    </section>
+
+    <section class="panel" id="usage">
+        <h2>2. How we use information</h2>
+
+        <ul>
+            <li>
+                To run the game and save your progress
+                on your device.
+            </li>
+            <li>
+                To understand how the game is played,
+                fix bugs and make it better (analytics).
+            </li>
+            <li>
+                To show the optional reward videos and
+                give you the reward when one is watched
+                to the end (advertising).
+            </li>
+            <li>To reply if you contact us.</li>
+        </ul>
+
+        <h3>Legal bases (EU, EEA and UK)</h3>
+
+        <p>
+            Our legitimate interest in running and
+            improving the game (analytics, fixing problems);
+            performing our service to you (rewards from
+            videos you chose to watch); and your consent
+            where the law requires it for ads, which you
+            can withdraw at any time (see section 6).
+        </p>
+    </section>
+
+    <section class="panel" id="sharing">
+        <h2>3. Who we share information with</h2>
+
+        <p>
+            We share information only with the service
+            providers that make the game work:
+        </p>
+
+        <ul>
+            <li>
+                <strong>Google AdMob</strong>, for the
+                optional reward videos.
+                <a href="https://policies.google.com/privacy">
+                    Privacy Policy
+                </a>
+            </li>
+            <li>
+                <strong>Newly</strong>, for anonymous
+                usage analytics on our behalf.
+                <a href="https://newly.app">Website</a>
+            </li>
+            <li>
+                <strong>Apple and Google</strong>
+                (the app stores), for downloading the
+                game and the rating card.
+                <a href="https://www.apple.com/legal/privacy/">
+                    Apple Privacy Policy
+                </a>
+                and
+                <a href="https://policies.google.com/privacy">
+                    Google Privacy Policy
+                </a>.
+            </li>
+        </ul>
+
+        <p>
+            We do not sell your personal information
+            and we do not share it for cross-context
+            behavioral advertising, as those terms are
+            used in California law.
+        </p>
+
+        <p>
+            We may disclose information if the law
+            requires it, or to protect the rights and
+            safety of our players or ourselves.
+        </p>
+
+        <p>
+            These providers may process information in
+            countries other than yours, including the
+            United States. Where the law requires it,
+            they use safeguards such as the European
+            Commission's Standard Contractual Clauses.
+        </p>
+    </section>
+
+    <section class="panel" id="retention">
+        <h2>4. How long we keep information</h2>
+
+        <ul>
+            <li>
+                <strong>Game progress:</strong> on your
+                device until you delete the game.
+            </li>
+            <li>
+                <strong>Analytics events:</strong> kept
+                for up to 24 months, then deleted or
+                fully aggregated.
+            </li>
+            <li>
+                <strong>Advertising data:</strong> kept
+                by Google under Google's own retention
+                rules.
+            </li>
+            <li>
+                <strong>Emails you send us:</strong> kept
+                as long as needed to help you, then deleted.
+            </li>
+        </ul>
+    </section>
+
+    <section class="panel" id="children">
+        <h2>5. Children and teens</h2>
+
+        <p>
+            Fluffy Cloud Clicker is made for teens aged
+            13 and over. It is not directed at children
+            under 13, and we do not knowingly collect
+            personal information from children under 13
+            (or under 16 where local law sets a higher age).
+        </p>
+
+        <p>
+            The game has no accounts, chat or ways to
+            share information with other players, and
+            ads are limited to non-personalized ads
+            rated T or lower.
+        </p>
+
+        <p>
+            If you are a parent or guardian and believe
+            your child under 13 has given us personal
+            information, for example by emailing us,
+            contact us and we will delete it.
+        </p>
+    </section>
+
+    <section class="panel" id="rights">
+        <h2>6. Your choices and rights</h2>
+
+        <h3>Optional advertising</h3>
+
+        <p>
+            Ads are optional. You can play without ever
+            watching a video.
+        </p>
+
+        <h3>Limit ad tracking</h3>
+
+        <p>
+            On Android, go to Settings &gt; Google &gt;
+            Ads (or Settings &gt; Privacy &gt; Ads) to
+            reset or delete your advertising ID.
+            On iPhone, the game never asks to track you.
+        </p>
+
+        <h3>Delete your game data</h3>
+
+        <p>
+            Delete the game from your device. Because
+            analytics use a random ID we cannot link to
+            you, we usually cannot find your analytics
+            events, but you can still ask us and we
+            will help where we can.
+        </p>
+
+        <h3>Your privacy rights</h3>
+
+        <p>
+            Depending on where you live (for example
+            under the EU and UK GDPR, the California
+            Consumer Privacy Act (CCPA/CPRA), Brazil's
+            LGPD, Canada's PIPEDA or Australia's Privacy
+            Act), you may have the right to:
+        </p>
+
+        <ul>
+            <li>
+                Ask what personal information we hold
+                about you and get a copy.
+            </li>
+            <li>Ask us to correct or delete it.</li>
+            <li>
+                Object to or restrict how we use it,
+                or withdraw consent.
+            </li>
+            <li>
+                Not be treated differently for using
+                your rights.
+            </li>
+            <li>
+                Complain to your local data protection
+                authority.
+            </li>
+        </ul>
+
+        <p>
+            To use any of these rights, email us
+            (section 9). We will reply within the time
+            your law requires, usually 30 days. We may
+            need to ask a question to confirm the
+            request is yours.
+        </p>
+    </section>
+
+    <section class="panel" id="security">
+        <h2>7. Security</h2>
+
+        <p>
+            Your progress is stored on your own device,
+            and information sent to our analytics and
+            ad providers travels over encrypted
+            connections (HTTPS).
+        </p>
+
+        <p>
+            No method is perfectly secure, but we only
+            collect the small amount of information
+            described here.
+        </p>
+    </section>
+
+    <section class="panel" id="changes">
+        <h2>8. Changes to this policy</h2>
+
+        <p>
+            If we change this policy we will update
+            the date at the top and, for important
+            changes, tell you in the game or on the
+            store page.
+        </p>
+    </section>
+
+    <section class="panel" id="contact">
+        <h2>9. Contact us</h2>
+
+        <p><strong>Dripvex Studios</strong></p>
+
+        <p>
+            Questions about this policy, or requests
+            about your information, can be sent to
+            the email below.
+        </p>
+
+        <a class="contact-email"
+           href="mailto:dripvexstudios@gmail.com">
+            dripvexstudios@gmail.com
+        </a>
+    </section>
+
+    <div class="back-home">
+        <a class="home-button" href="index.html">
+            Back to Homepage
+        </a>
+    </div>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Dripvex Studios. All rights reserved.</p>
+
+    <div>
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support</a>
+    </div>
+</footer>
+
+</body>
+</html>
